@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#302C4F">
+    <title>LANDCHECK 360 | SPIP STPN</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="#beranda"><span>✦</span> LANDCHECK 360</a>
+    <nav class="nav-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#kampus">Kampus STPN 3D</a>
+        <a href="#data">Data Bidang</a>
+        <a href="#analisis">Hasil Audit</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="beranda">
+        <div class="hero-text">
+            <div class="magic-label">✦ DUNIA SURVEI DAN PEMETAAN STPN ✦</div>
+            <h1>Selamat Datang,<span>Calon Juru Ukur!</span></h1>
+            <p>Jelajahi dunia survei dan pemetaan bersama keluarga besar SPIP. Pelajari data pertanahan dan lakukan pemeriksaan konsistensi luas bidang tanah.</p>
+            <div class="hero-buttons">
+                <a href="#dashboard" class="btn-primary">Lihat Dashboard</a>
+                <a href="#kampus" class="btn-secondary">Jelajahi Kampus 3D</a>
+            </div>
+            <div class="hero-location">📍 Politeknik Agraria STPN · Yogyakarta</div>
+        </div>
+
+   
+<div class="hero-mascot">
+
+    <!-- Hiasan orbit -->
+    <div class="mascot-orbit"></div>
+    <div class="mascot-orbit orbit-two"></div>
+
+    <!-- Bintang dekorasi -->
+    <span class="mascot-star star-one">✦</span>
+    <span class="mascot-star star-two">✧</span>
+    <span class="mascot-star star-three">✦</span>
+    <span class="mascot-star star-four">✧</span>
+
+    <!-- Ornamen koordinat -->
+    <span class="coordinate coordinate-one">X: 07°45'</span>
+    <span class="coordinate coordinate-two">Y: 110°22'</span>
+
+    <!-- Efek cahaya -->
+    <div class="mascot-glow"></div>
+
+    <!-- Gambar maskot -->
+ 
+<div class="hero-mascot">
+
+    <!-- Cahaya di belakang maskot -->
+    <div class="mascot-glow"></div>
+
+    <!-- Orbit dekoratif -->
+    <div class="mascot-orbit orbit-one"></div>
+    <div class="mascot-orbit orbit-two"></div>
+
+    <!-- Hiasan bintang -->
+    <span class="mascot-star star-one">✦</span>
+    <span class="mascot-star star-two">✧</span>
+    <span class="mascot-star star-three">✦</span>
+    <span class="mascot-star star-four">✧</span>
+    <span class="mascot-star star-five">✧</span>
+
+    <!-- Koordinat dekoratif -->
+    <span class="coordinate coordinate-one">X: 07°45'</span>
+    <span class="coordinate coordinate-two">Y: 110°22'</span>
+
+    <!-- Maskot -->
+    <div class="mascot-picture">
+        <img
+            src="maskot-spip.png"
+            alt="Maskot taruna dan taruni SPIP"
+            onerror="if (!this.dataset.fallback) { this.dataset.fallback='1'; this.src='maskot-spip.webp'; } else { this.style.display='none'; document.getElementById('maskotError').style.display='block'; }"
+        >
+    </div>
+
+    <p id="maskotError" style="display:none;color:white;">
+        Gambar maskot tidak ditemukan. Periksa nama file gambar.
+    </p>
+
+    <div class="mascot-caption">
+        Sahabat Perjalanan Taruna SPIP 🦏
+    </div>
+
+</div>
+</section>
+
+
+</div>
+</section>
+
+    <section class="section-card" id="dashboard">
+        <div class="section-title">
+            <div>
+                <span class="section-kicker">RINGKASAN PEMERIKSAAN</span>
+                <h2>Dashboard Audit</h2>
+                <p>Ringkasan perbandingan luas Buku Tanah dan Surat Ukur (data simulasi).</p>
+            </div>
+            <span class="simulation-label">DATA SIMULASI</span>
+        </div>
+
+        <div class="summary">
+            <div class="stat-card peach"><span>Jumlah Bidang</span><h3 id="jumlahBidang">0</h3><small>Objek simulasi</small></div>
+            <div class="stat-card purple"><span>Total Luas BT</span><h3 id="totalBT">0 m²</h3><small>Buku Tanah</small></div>
+            <div class="stat-card cyan"><span>Total Luas SU</span><h3 id="totalSU">0 m²</h3><small>Surat Ukur</small></div>
+            <div class="stat-card indigo"><span>Selisih Neto</span><h3 id="totalSelisih">0 m²</h3><small>SU dikurangi BT (dapat saling meniadakan)</small></div>
+            <div class="stat-card rose"><span>Selisih Mutlak</span><h3 id="totalMutlak">0 m²</h3><small>Jumlah |SU − BT| per bidang</small></div>
+        </div>
+    </section>
+
+    <section class="section-card campus-section" id="kampus">
+        <div class="section-title">
+            <div>
+                <span class="section-kicker">JELAJAH LINGKUNGAN KAMPUS</span>
+                <h2>Miniatur 3D Kampus STPN</h2>
+                <p>Model tiga dimensi konseptual lingkungan kampus.</p>
+            </div>
+            <span class="simulation-label">VISUALISASI 3D</span>
+        </div>
+
+        <div class="campus-toolbar">
+            <span>🏛️ Politeknik Agraria STPN · Yogyakarta</span>
+            <span>Putar · Geser · Perbesar</span>
+        </div>
+
+        <div class="kontrol-3d"><button id="toggle3D" class="btn-toggle" type="button" aria-pressed="true"></button></div>
+        <div id="campus3D" role="img" aria-label="Model 3D ilustratif kompleks kampus dengan enam kotak bidang simulasi P-01 sampai P-06">
+            <div id="loading3D">Menyiapkan miniatur kampus 3D...</div>
+        </div>
+
+        <div class="info-bidang" id="infoBidang" aria-live="polite"></div>
+
+        <div class="campus-legend">
+            <span><i class="legend-dot building-dot"></i> Bangunan</span>
+            <span><i class="legend-dot garden-dot"></i> Taman</span>
+            <span><i class="legend-dot road-dot"></i> Jalan</span>
+            <span><i class="legend-dot dot-sesuai"></i> Bidang: sesuai</span>
+            <span><i class="legend-dot dot-kecil"></i> Bidang: selisih kecil</span>
+            <span><i class="legend-dot dot-telaah"></i> Bidang: perlu ditelaah</span>
+        </div>
+
+        <div class="map-note">
+            Model kampus merupakan ilustrasi konseptual untuk pembelajaran, tanpa skala resmi, dan bukan denah,
+            replika, atau hasil pengukuran. Tata letak bangunan direkaan. Ukuran kotak bidang hanya
+            ilustratif (sebanding dengan akar luas BT) dan warnanya mengikuti ambang simulasi.
+        </div>
+    </section>
+
+    <section class="section-card" id="data">
+        <div class="section-title">
+            <div>
+                <span class="section-kicker">ARSIP DATA PERTANAHAN</span>
+                <h2>Data Simulasi Bidang Tanah</h2>
+                <p>Perbandingan luas Buku Tanah dan Surat Ukur.</p>
+            </div>
+        </div>
+        <div class="kontrol-ambang">
+            <label for="toleransi">Ambang selisih relatif (simulasi): <input id="toleransi" type="number" min="0" max="100" step="0.1" value="2"> %</label>
+            <small>Parameter latihan, bukan ketentuan hukum. Gunakan acuan resmi yang Anda kutip sendiri jika dipakai sebagai rujukan.</small>
+        </div>
+        <div id="tabelData"></div>
+    </section>
+
+    <section class="section-card" id="analisis">
+        <div class="section-title">
+            <div>
+                <span class="section-kicker">PEMERIKSAAN DAN PERHITUNGAN</span>
+                <h2>Hasil Latihan Audit</h2>
+                <p>Hasil perhitungan selisih luas bidang simulasi (selisih, persentase, dan status terhadap ambang simulasi).</p>
+            </div>
+        </div>
+        <div id="hasilAnalisis"></div>
+        <p id="pesanGrafik" class="pesan-grafik" hidden></p>
+        <div class="chart-container"><canvas id="grafikSelisih" role="img" aria-label="Grafik batang selisih SU dikurangi BT per bidang"></canvas></div>
+        <div class="chart-container"><canvas id="grafikAudit" role="img" aria-label="Grafik batang perbandingan luas BT dan SU per bidang"></canvas></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h2>LANDCHECK 360</h2>
+    <p>Media Pembelajaran Survei, Pemetaan, dan Informasi Pertanahan</p>
+    <p>Politeknik Agraria STPN · Yogyakarta</p>
+    <small>Seluruh data bidang tanah yang ditampilkan merupakan data simulasi. Model 3D adalah ilustrasi konseptual, bukan denah atau hasil pengukuran.</small>
+    <div class="kredit">
+        <p>Disusun oleh: [ni keisha andini mokong_2502010059_SPIPB] · Prodi SPIP, Politeknik Agraria STPN · Proyek Literasi Digital</p>
+        <p>Pengembangan kode dibantu AI (ChatGPT), kemudian diperiksa dan dikritisi dengan bantuan Claude dan Gemini sebagai pendukung pembelajaran; seluruh isi menjadi tanggung jawab penyusun.</p>
+        <p>Sumber ilustrasi maskot: [Merupakan generate AI dengan Promt style Prinrest] </p>
+    </div>
+</footer>
+
+<!-- JavaScript utama memuat Chart.js dan Three.js (salinan lokal di folder libs/ bila ada, selain itu CDN) -->
+<script src="script.js"></script>
+</body>
+</html>
